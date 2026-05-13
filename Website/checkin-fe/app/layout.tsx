@@ -16,8 +16,15 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "Du lịch Cần Thơ | Chợ nổi Cái Răng, Cồn Sơn, Cù Lao Mây",
+
   description:
     "Khám phá du lịch Cần Thơ với Chợ nổi Cái Răng, Cồn Sơn, Cù Lao Mây, lịch trình, kinh nghiệm, đặc sản và địa điểm check-in miền Tây.",
+
+  icons: {
+    icon: "/Checkin.png",
+    shortcut: "/Checkin.png",
+    apple: "/Checkin.png",
+  },
 };
 
 export default function RootLayout({

@@ -13,7 +13,9 @@ export default function Navbar() {
       <nav className="container-custom flex h-20 items-center justify-between">
         <Link href="/" className="group flex items-center gap-3">
           <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-xl font-black text-primary-dark shadow-soft transition group-hover:scale-105">
-            CT
+            <Link href="/Checkin.png">
+              <img src="/Checkin.png" alt="Checkin Cần Thơ" className="h-full w-full object-cover" />
+            </Link>
           </div>
 
           <div>
